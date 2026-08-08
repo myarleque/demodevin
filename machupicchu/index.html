@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b1411" />
+    <title>Machu Picchu 3D — Devin Meetup Lima</title>
+    <meta
+      name="description"
+      content="Experiencia 3D interactiva inspirada en Machu Picchu, construida con Three.js para el Devin Meetup Lima."
+    />
+    <script type="module" crossorigin src="./assets/index-BVRmR3Nd.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BmPZkMU8.css">
+  </head>
+  <body>
+    <!-- Pantalla de carga: se mantiene visible hasta que la escena hizo su
+         primer render, para que nadie vea un canvas negro. -->
+    <div class="loader" id="loader" role="status" aria-live="polite">
+      <div class="loader__inner">
+        <p class="loader__label">DEVIN MEETUP · LIMA 🇵🇪</p>
+        <h2 class="loader__title">Machu Picchu 3D</h2>
+        <div class="loader__bar"><span id="loader-fill"></span></div>
+        <p class="loader__status" id="loader-status">Iniciando</p>
+      </div>
+    </div>
+
+    <canvas class="webgl" id="webgl"></canvas>
+
+    <main>
+      <section class="hero">
+        <div class="hero__content">
+          <p class="eyebrow">DEVIN MEETUP · LIMA 🇵🇪</p>
+          <h1>
+            <span>MACHU PICCHU</span>
+            <span class="hero__thin">3D EXPERIENCE</span>
+          </h1>
+          <p class="hero__lead">Construyendo experiencias con IA y código</p>
+          <a class="button" href="#capitulo-ruins">EXPLORAR MACHU PICCHU</a>
+        </div>
+        <div class="hero__scroll" aria-hidden="true">
+          <span></span>Desplázate
+        </div>
+      </section>
+
+      <!-- Los capítulos del recorrido se generan desde el mismo guion que usa
+           la cámara (src/animations/waypoints.js). -->
+      <div id="chapters"></div>
+    </main>
+
+    <aside class="hud panel" aria-label="Información del proyecto">
+      <p class="hud__title">THREE.JS</p>
+      <p class="hud__sub">3D WEB EXPERIENCE</p>
+      <p class="hud__tag">DEVIN × GDG LIMA</p>
+      <button class="hud__reset" id="reset-camera" type="button">
+        Reiniciar cámara
+      </button>
+    </aside>
+
+    <footer class="footer panel">
+      <div>
+        <p class="footer__title">Construido con Three.js</p>
+        <p class="footer__sub">Demo para Devin Meetup Lima</p>
+        <p class="footer__sub">GDG Lima 🇵🇪</p>
+      </div>
+      <nav class="footer__links">
+        <a href="https://github.com/myarleque/demodevin" target="_blank" rel="noreferrer noopener">GitHub</a>
+        <a href="https://gdg.community.dev/gdg-lima/" target="_blank" rel="noreferrer noopener">GDG Lima</a>
+        <a href="https://devin.ai" target="_blank" rel="noreferrer noopener">Devin</a>
+      </nav>
+    </footer>
+
+  </body>
+</html>
