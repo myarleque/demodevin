@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Algoritmos y estructuras de datos para secundaria</title>
+    <meta
+      name="description"
+      content="Guía sencilla para estudiantes de secundaria: qué es un algoritmo, estructuras de datos básicas, búsqueda y ordenamiento, y una ruta para empezar a practicar."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <span class="logo">demodevin</span>
+      <nav>
+        <a href="index.html">Intro a Devin</a>
+        <a href="#que-es">Qué es un algoritmo</a>
+        <a href="#estructuras">Estructuras</a>
+        <a href="#tecnicas">Búsqueda y orden</a>
+        <a href="#practicar">Cómo practicar</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <h1>Algoritmos para secundaria</h1>
+        <p class="lead">
+          Programar es, sobre todo, explicar bien los pasos. Esta guía usa
+          ejemplos del día a día para entender algoritmos y estructuras de
+          datos desde cero, sin fórmulas raras.
+        </p>
+        <a class="cta" href="#que-es">Empezar</a>
+      </section>
+
+      <section id="que-es" class="section">
+        <h2>¿Qué es un algoritmo?</h2>
+        <p>
+          Un algoritmo es una lista de pasos, en orden, que resuelve un
+          problema y siempre termina. Preparar un sándwich es un algoritmo:
+          sacar el pan, poner el relleno, cerrar. Si cambias el orden, el
+          resultado cambia.
+        </p>
+        <ol class="steps">
+          <li>
+            <strong>Entrada</strong> — lo que recibes: los ingredientes, una
+            lista de notas, los nombres del salón.
+          </li>
+          <li>
+            <strong>Pasos</strong> — instrucciones claras, sin ambigüedad
+            («corta el pan», no «prepara algo»).
+          </li>
+          <li>
+            <strong>Decisiones y repeticiones</strong> — «si llueve, lleva
+            paraguas»; «repite hasta que no queden hojas».
+          </li>
+          <li>
+            <strong>Salida</strong> — el resultado: el sándwich, el promedio,
+            la lista ordenada.
+          </li>
+        </ol>
+        <p class="note">
+          Truco de estudio: escribe el algoritmo en español antes de escribirlo
+          en código. Eso se llama <em>pseudocódigo</em> y evita la mitad de los
+          errores.
+        </p>
+      </section>
+
+      <section id="estructuras" class="section">
+        <h2>Estructuras de datos básicas</h2>
+        <p>
+          Una estructura de datos es la forma en que guardas la información.
+          Elegir bien la estructura hace que el algoritmo sea fácil… o
+          imposible.
+        </p>
+        <div class="cards">
+          <article class="card">
+            <h3>Lista o arreglo</h3>
+            <p>
+              Casilleros numerados en fila. Como la lista de asistencia: vas
+              directo al puesto 12 sin mirar los demás.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Pila (stack)</h3>
+            <p>
+              El último que entra es el primero que sale, como una pila de
+              platos. Es lo que usa el botón «deshacer».
+            </p>
+          </article>
+          <article class="card">
+            <h3>Cola (queue)</h3>
+            <p>
+              El primero que llega es el primero que sale, como la fila del
+              quiosco o la cola de impresión.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Diccionario</h3>
+            <p>
+              Pares clave–valor: buscas por el nombre y obtienes el dato, como
+              la agenda del celular.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Árbol</h3>
+            <p>
+              Información que se ramifica: el árbol genealógico, las carpetas
+              de tu computadora, un menú con submenús.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Grafo</h3>
+            <p>
+              Puntos conectados entre sí: estaciones de metro, amistades en una
+              red social, rutas de un mapa.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="tecnicas" class="section">
+        <h2>Búsqueda y ordenamiento</h2>
+        <p>
+          Casi todo lo que hace una app es buscar y ordenar. Estas son las
+          cuatro ideas con las que empieza cualquiera.
+        </p>
+        <ul class="list">
+          <li>
+            <strong>Búsqueda lineal</strong> — revisas uno por uno hasta
+            encontrarlo. Sirve siempre, pero es lenta si hay muchos datos.
+          </li>
+          <li>
+            <strong>Búsqueda binaria</strong> — si la lista está ordenada,
+            abres por la mitad y descartas media lista cada vez. Es el juego de
+            «adivina el número del 1 al 100» en 7 intentos.
+          </li>
+          <li>
+            <strong>Ordenamiento por selección</strong> — buscas el menor, lo
+            pones primero, y repites. Es como ordenar cartas en la mano.
+          </li>
+          <li>
+            <strong>Ordenamiento por burbuja</strong> — comparas vecinos y los
+            intercambias si están al revés; los grandes «suben» al final.
+          </li>
+        </ul>
+        <p class="note">
+          Idea clave: con 1 000 000 de datos, la búsqueda lineal hace hasta un
+          millón de comparaciones y la binaria unas 20. Por eso importa
+          <em>qué tan rápido crece</em> el trabajo, no cuánto tarda tu
+          computadora.
+        </p>
+      </section>
+
+      <section id="practicar" class="section">
+        <h2>Cómo practicar</h2>
+        <ol class="steps">
+          <li>
+            <strong>Sin computadora</strong> — escribe en tu cuaderno los pasos
+            para ordenar alfabéticamente los nombres del salón.
+          </li>
+          <li>
+            <strong>Bloques</strong> — arma tus primeros programas en Scratch o
+            Blockly; las ideas son las mismas que en cualquier lenguaje.
+          </li>
+          <li>
+            <strong>Un lenguaje real</strong> — Python es el más amable para
+            empezar: pocas reglas y mucho resultado visible.
+          </li>
+          <li>
+            <strong>Retos cortos</strong> — un ejercicio al día vale más que
+            cinco horas un domingo. Repite el que te salió mal.
+          </li>
+          <li>
+            <strong>Explícaselo a alguien</strong> — si puedes contar tu
+            solución en voz alta, la entendiste de verdad.
+          </li>
+        </ol>
+      </section>
+
+      <section class="section cta-final">
+        <h2>Tu primer reto</h2>
+        <p>
+          Escribe los pasos para encontrar la nota más alta del salón mirando
+          la lista una sola vez. Cuando te salga, cámbialo para encontrar las
+          dos más altas.
+        </p>
+        <a class="cta" href="index.html">Volver a la intro</a>
+        <p class="note">
+          ¿Vienes a la conferencia? Mira también la
+          <a href="lima.html">guía de Lima para devs</a>.
+        </p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>demodevin · Algoritmos y estructuras de datos para secundaria</p>
+    </footer>
+  </body>
+</html>

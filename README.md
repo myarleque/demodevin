@@ -4,6 +4,7 @@ Sitio estático (HTML + CSS) publicado en GitHub Pages:
 
 - Landing de introducción a Devin: https://myarleque.github.io/demodevin/
 - Guía de Lima para devs de conferencia: https://myarleque.github.io/demodevin/lima.html
+- Algoritmos y estructuras de datos para secundaria: https://myarleque.github.io/demodevin/algoritmos.html
 
 ## Uso
 
