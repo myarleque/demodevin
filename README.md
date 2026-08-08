@@ -1,7 +1,9 @@
 # demodevin
 
-Landing estática de introducción a Devin (HTML + CSS), publicada en GitHub Pages:
-https://myarleque.github.io/demodevin/
+Sitio estático (HTML + CSS) publicado en GitHub Pages:
+
+- Landing de introducción a Devin: https://myarleque.github.io/demodevin/
+- Guía de Lima para devs de conferencia: https://myarleque.github.io/demodevin/lima.html
 
 ## Uso
 
