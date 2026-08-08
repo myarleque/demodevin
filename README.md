@@ -1,6 +1,7 @@
 # demodevin
 
-Front simple de un Hello World en web (HTML + CSS estático).
+Landing estática de introducción a Devin (HTML + CSS), publicada en GitHub Pages:
+https://myarleque.github.io/demodevin/
 
 ## Uso
 

@@ -3,13 +3,84 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Hola Mundo</title>
+    <title>Intro a Devin</title>
+    <meta
+      name="description"
+      content="Introducción a Devin, el ingeniero de software con IA que trabaja en su propia máquina."
+    />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <main class="card">
-      <h1>Hello World</h1>
-      <p>Hola mundo desde demodevin</p>
+    <header class="nav">
+      <span class="logo">demodevin</span>
+      <nav>
+        <a href="#que-es">Qué es</a>
+        <a href="#como-funciona">Cómo funciona</a>
+        <a href="#casos">Casos de uso</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <h1>Hola, soy Devin</h1>
+        <p class="lead">
+          Un ingeniero de software con IA que trabaja en su propia máquina:
+          escribe código, lo ejecuta, lo prueba y abre pull requests.
+        </p>
+        <a class="cta" href="#que-es">Conocer más</a>
+      </section>
+
+      <section id="que-es" class="section">
+        <h2>¿Qué es Devin?</h2>
+        <p>
+          Devin es un agente de ingeniería que recibe una tarea en lenguaje
+          natural y la lleva de principio a fin: explora el repositorio,
+          implementa los cambios, valida el resultado y entrega una PR lista
+          para revisar.
+        </p>
+      </section>
+
+      <section id="como-funciona" class="section">
+        <h2>Cómo funciona</h2>
+        <ol class="steps">
+          <li><strong>Describes la tarea</strong> en texto plano.</li>
+          <li><strong>Devin explora</strong> el código y arma un plan.</li>
+          <li><strong>Implementa y prueba</strong> en su propio entorno.</li>
+          <li><strong>Abre una PR</strong> y itera con tus comentarios.</li>
+        </ol>
+      </section>
+
+      <section id="casos" class="section">
+        <h2>Casos de uso</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>Bugs y mantenimiento</h3>
+            <p>Reproduce el fallo, lo corrige y añade la prueba que faltaba.</p>
+          </article>
+          <article class="card">
+            <h3>Nuevas funcionalidades</h3>
+            <p>Implementa features siguiendo las convenciones del repo.</p>
+          </article>
+          <article class="card">
+            <h3>Migraciones y refactors</h3>
+            <p>Cambios repetitivos a gran escala sin perder el detalle.</p>
+          </article>
+          <article class="card">
+            <h3>Automatización</h3>
+            <p>Tareas programadas y flujos disparados por eventos.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section cta-final">
+        <h2>¿Listo para probarlo?</h2>
+        <p>Esta misma página fue creada y desplegada por Devin.</p>
+        <a class="cta" href="https://docs.devin.ai">Ver documentación</a>
+      </section>
     </main>
+
+    <footer class="footer">
+      <p>demodevin · Demo de una landing estática publicada en GitHub Pages</p>
+    </footer>
   </body>
 </html>
